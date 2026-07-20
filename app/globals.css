@@ -1,26 +1,169 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ==========================================================================
+   Qwestai design tokens (Tailwind v4 CSS config)
+   Dark background + hot pink -> orange gradient brand system.
+   ========================================================================== */
+
+@theme {
+  /* Core surfaces */
+  --color-background: #0a0710;
+  --color-surface: #14101f;
+  --color-surface-2: #1b1526;
+  --color-foreground: #f5f2fb;
+  --color-muted: #a99fc0;
+  --color-subtle: #6f6685;
+  --color-border: rgba(255, 255, 255, 0.08);
+
+  /* Brand gradient stops */
+  --color-brand-pink: #ff3d9a;
+  --color-brand-magenta: #ff5c8a;
+  --color-brand-orange: #ff7a1a;
+  --color-brand-amber: #ffab3d;
+
+  /* Fonts (wired in layout.tsx via next/font) */
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-display), ui-sans-serif, system-ui, sans-serif;
+
+  /* Motion */
+  --animate-gradient-shift: gradient-shift 8s ease infinite;
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-float: float 6s ease-in-out infinite;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes gradient-shift {
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
   }
 }
 
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Reusable brand utilities
+   -------------------------------------------------------------------------- */
+
+/* Gradient text */
+.text-gradient {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-brand-pink),
+    var(--color-brand-orange)
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Solid gradient fill (buttons, chips) */
+.bg-brand-gradient {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-brand-pink),
+    var(--color-brand-orange)
+  );
+}
+
+/* Animated / larger gradient for hero glows */
+.bg-brand-gradient-animated {
+  background-image: linear-gradient(
+    100deg,
+    var(--color-brand-pink),
+    var(--color-brand-magenta),
+    var(--color-brand-orange)
+  );
+  background-size: 200% 200%;
+  animation: var(--animate-gradient-shift);
+}
+
+/* Soft ambient radial glow used behind sections */
+.brand-glow {
+  background: radial-gradient(
+    50% 50% at 50% 50%,
+    rgba(255, 61, 154, 0.35) 0%,
+    rgba(255, 122, 26, 0.12) 45%,
+    transparent 100%
+  );
+}
+
+/* Thin gradient border via mask trick */
+.gradient-border {
+  position: relative;
+}
+.gradient-border::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(
+    130deg,
+    rgba(255, 61, 154, 0.6),
+    rgba(255, 122, 26, 0.35),
+    transparent 60%
+  );
+  -webkit-mask:
+    linear-gradient(#fff 0 0) content-box,
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* Marquee track (duplicated content, translate -50%) */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: var(--animate-marquee);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .bg-brand-gradient-animated,
+  .animate-float {
+    animation: none !important;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Focus ring for accessibility on dark bg */
+:focus-visible {
+  outline: 2px solid var(--color-brand-pink);
+  outline-offset: 2px;
+  border-radius: 4px;
 }
