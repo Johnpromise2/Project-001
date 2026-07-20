@@ -9,7 +9,7 @@ const DRAFTS: Draft[] = [
     langs: "EN → ES, FR",
     duration: "4:12",
     status: "Ready",
-    gradient: "bg-[linear-gradient(135deg,#ff3d9a,#ff7a1a)]",
+    gradient: "bg-[linear-gradient(135deg,#f0158c,#ff6b4a)]",
   },
   {
     title: "Weekly AI News Rundown",
@@ -17,7 +17,7 @@ const DRAFTS: Draft[] = [
     langs: "EN → DE",
     duration: "2:48",
     status: "Rendering",
-    gradient: "bg-[linear-gradient(135deg,#7a5cff,#ff3d9a)]",
+    gradient: "bg-[linear-gradient(135deg,#7a5cff,#f0158c)]",
   },
   {
     title: "How I Built My Studio",
@@ -25,7 +25,7 @@ const DRAFTS: Draft[] = [
     langs: "EN → PT, HI",
     duration: "6:30",
     status: "Dubbing",
-    gradient: "bg-[linear-gradient(135deg,#ff7a1a,#ffab3d)]",
+    gradient: "bg-[linear-gradient(135deg,#ff6b4a,#ff9e5c)]",
   },
 ];
 

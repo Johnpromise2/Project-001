@@ -6,7 +6,7 @@
    ========================================================================== */
 
 @theme {
-  /* Core surfaces */
+  /* Core surfaces — dark */
   --color-background: #0a0710;
   --color-surface: #14101f;
   --color-surface-2: #1b1526;
@@ -16,10 +16,10 @@
   --color-border: rgba(255, 255, 255, 0.08);
 
   /* Brand gradient stops */
-  --color-brand-pink: #ff3d9a;
-  --color-brand-magenta: #ff5c8a;
-  --color-brand-orange: #ff7a1a;
-  --color-brand-amber: #ffab3d;
+  --color-brand-pink: #f0158c;
+  --color-brand-magenta: #ff3d6e;
+  --color-brand-orange: #ff6b4a;
+  --color-brand-amber: #ff9e5c;
 
   /* Fonts (wired in layout.tsx via next/font) */
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
@@ -113,8 +113,8 @@ body {
 .brand-glow {
   background: radial-gradient(
     50% 50% at 50% 50%,
-    rgba(255, 61, 154, 0.35) 0%,
-    rgba(255, 122, 26, 0.12) 45%,
+    rgba(240, 21, 140, 0.35) 0%,
+    rgba(255, 107, 74, 0.12) 45%,
     transparent 100%
   );
 }
@@ -131,8 +131,8 @@ body {
   padding: 1px;
   background: linear-gradient(
     130deg,
-    rgba(255, 61, 154, 0.6),
-    rgba(255, 122, 26, 0.35),
+    rgba(240, 21, 140, 0.6),
+    rgba(255, 107, 74, 0.35),
     transparent 60%
   );
   -webkit-mask:

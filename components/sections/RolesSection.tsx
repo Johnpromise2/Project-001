@@ -33,7 +33,7 @@ export function RolesSection() {
               <Reveal key={role.id} delay={(i % 2) * 0.1}>
                 <div className="gradient-border group relative flex h-full flex-col rounded-2xl border border-border bg-background/60 p-7 transition-transform hover:-translate-y-1">
                   <div className="flex items-start gap-4">
-                    <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-brand-gradient text-white shadow-[0_8px_24px_-8px_rgba(255,61,154,0.6)]">
+                    <span className="grid size-12 shrink-0 place-items-center rounded-xl bg-brand-gradient text-white shadow-[0_8px_24px_-8px_rgba(240,21,140,0.6)]">
                       <Icon className="size-6" aria-hidden />
                     </span>
                     <div>

@@ -21,7 +21,7 @@ export function FinalCTA() {
           the subtitles. Your audience — everywhere — does the rest.
         </p>
         <div className="mt-9">
-          <Button href="#pricing" size="lg">
+          <Button href="/login" size="lg">
             Start free week
             <ArrowRight className="size-4" aria-hidden />
           </Button>

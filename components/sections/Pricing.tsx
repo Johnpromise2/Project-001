@@ -71,7 +71,7 @@ export function Pricing() {
                 </ul>
 
                 <Button
-                  href="#"
+                  href="/login"
                   size="md"
                   variant={tier.highlighted ? "primary" : "secondary"}
                   className="mt-8 w-full"

@@ -30,7 +30,7 @@ export function AppSidebar() {
           className={cn(
             "flex items-center gap-2.5 rounded-lg px-2.5 py-2 text-xs font-medium transition-colors",
             active
-              ? "bg-brand-gradient text-white shadow-[0_4px_16px_-4px_rgba(255,61,154,0.6)]"
+              ? "bg-brand-gradient text-white shadow-[0_4px_16px_-4px_rgba(240,21,140,0.6)]"
               : "text-subtle",
           )}
         >

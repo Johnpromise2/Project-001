@@ -45,7 +45,7 @@ export function Hero() {
           </p>
 
           <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-            <Button href="#pricing" size="lg">
+            <Button href="/login" size="lg">
               Start free week
               <ArrowRight className="size-4" aria-hidden />
             </Button>

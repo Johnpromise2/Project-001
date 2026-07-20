@@ -14,7 +14,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-5 sm:px-8">
         {/* logo */}
         <Link href="#top" className="flex items-center gap-2">
-          <span className="grid size-8 place-items-center rounded-lg bg-brand-gradient shadow-[0_4px_16px_-4px_rgba(255,61,154,0.6)]">
+          <span className="grid size-8 place-items-center rounded-lg bg-brand-gradient shadow-[0_4px_16px_-4px_rgba(240,21,140,0.6)]">
             <Sparkles className="size-4 text-white" aria-hidden />
           </span>
           <span className="font-display text-lg font-bold tracking-tight">
@@ -36,10 +36,10 @@ export function Navbar() {
         </nav>
 
         <div className="hidden items-center gap-3 md:flex">
-          <Button variant="ghost" size="sm" href="#">
+          <Button variant="ghost" size="sm" href="/login">
             Log in
           </Button>
-          <Button size="sm" href="#pricing">
+          <Button size="sm" href="/login">
             Start free week
           </Button>
         </div>
@@ -71,10 +71,10 @@ export function Navbar() {
             ))}
           </nav>
           <div className="mt-3 flex flex-col gap-2">
-            <Button variant="secondary" size="md" href="#">
+            <Button variant="secondary" size="md" href="/login">
               Log in
             </Button>
-            <Button size="md" href="#pricing">
+            <Button size="md" href="/login">
               Start free week
             </Button>
           </div>
