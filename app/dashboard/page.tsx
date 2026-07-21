@@ -8,6 +8,10 @@ export const metadata: Metadata = {
   robots: { index: false, follow: false },
 };
 
+// Always render per-request — this page reads the visitor's own session and
+// must never be statically prerendered at build time.
+export const dynamic = "force-dynamic";
+
 const STATUS_STYLES: Record<string, string> = {
   completed: "bg-emerald-400/15 text-emerald-300",
   processing: "bg-brand-orange/15 text-brand-amber",
