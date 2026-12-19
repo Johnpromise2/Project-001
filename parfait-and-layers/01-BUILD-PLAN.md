@@ -12,6 +12,7 @@ Files in this folder:
 | `02-MENU-SETUP.md` | Every item, size, option list and rule to enter in Square |
 | `03-WEBSITE-COPY.md` | Ready-to-paste text for the coming-soon page, five pages and footer |
 | `04-CLIENT-MENU-FORM.xlsx` | Spreadsheet the client fills in: hours, delivery, prices, options, allergens |
+| `05-CLIENT-CHECKLIST.md` | Everything the client must do or provide, to forward to her |
 
 ---
 
