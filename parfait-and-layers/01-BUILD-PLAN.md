@@ -13,6 +13,24 @@ Files in this folder:
 | `03-WEBSITE-COPY.md` | Ready-to-paste text for the coming-soon page, five pages and footer |
 | `04-CLIENT-MENU-FORM.xlsx` | Spreadsheet the client fills in: hours, delivery, prices, options, allergens |
 | `05-CLIENT-CHECKLIST.md` | Everything the client must do or provide, to forward to her |
+| `images/` | Product photos (800 × 800, one per item) and collection banners, cut from the concept images |
+
+---
+
+## Schedule
+
+| Dates | Who | Work | Done when |
+| --- | --- | --- | --- |
+| Sat 19 – Wed 23 Dec 2026 | You | Send the kickoff email, menu form and client checklist. Book a video call for her Square sign-up | Email sent |
+| Sat 19 – Wed 23 Dec 2026 | Client | Pays the first $250, opens the Square account on the call, adds you as a team member, sends logo files | You can log in to her Square account as a team member |
+| 24 Dec – 3 Jan | Client | Fills in the menu form over the holidays | Form returned by **Fri 8 Jan** at the latest |
+| Mon 4 – Fri 8 Jan 2027 | You | Week 1: business settings, theme, coming-soon page | **Coming-soon page live Fri 8 Jan** |
+| Mon 11 – Fri 15 Jan | You | Week 2: menu in the Item Library, five pages, footer pages | Every item and page built |
+| Mon 18 – Fri 22 Jan | You and client | Week 3: ordering settings, printer, testing, training | **Handover Fri 22 Jan**, final $250 |
+| By early March | Client | Professional photographs; legal set-up (council registration, insurance) | Photos sent to you |
+| Early April | You and client | Launch steps (see the end of this plan) | **Online ordering switched on** |
+
+If her Square account isn't ready by 4 January, every date moves back by the same number of days.
 
 ---
 
@@ -47,8 +65,8 @@ In the Square Online site editor:
 
 ### Day 3 — Coming-soon page (2 h)
 - [ ] Build one page using the coming-soon copy in `03-WEBSITE-COPY.md`
-- [ ] Hero image: The Fresh Collection concept image
-- [ ] Three collection blocks with their concept images
+- [ ] Hero image: `images/banner-fresh-collection-with-title.jpg` (or the `-no-title` version if the theme puts its own text over the image)
+- [ ] Three collection blocks with the three `images/banner-*-no-title.jpg` files
 - [ ] Email sign-up section (collects into Square's customer list) with a marketing-consent line
 - [ ] Social links in the footer
 - [ ] Turn **off** online ordering until launch
@@ -67,7 +85,7 @@ Follow `02-MENU-SETUP.md` in this order:
 2. [ ] Create **categories**
 3. [ ] Create **items**, add sizes (variations), attach option lists, set rules
 4. [ ] Add descriptions with ingredients and an allergen line to every item
-5. [ ] Upload a photo to every item (concept images for now)
+5. [ ] Upload a photo to every item from `images/item-*.jpg` (concept images for now). Lifestyle Edit bundles: use the Fresh Collection banner until real photos arrive
 
 ### Day 7 — Pages (3 h)
 Using `03-WEBSITE-COPY.md`:
