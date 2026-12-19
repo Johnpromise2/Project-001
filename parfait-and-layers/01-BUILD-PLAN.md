@@ -7,9 +7,11 @@ Files in this folder:
 
 | File | What it is |
 | --- | --- |
+| `00-KICKOFF-EMAIL.md` | Email to send the client to start the project |
 | `01-BUILD-PLAN.md` | This plan: the order of work and the test checklist |
 | `02-MENU-SETUP.md` | Every item, size, option list and rule to enter in Square |
 | `03-WEBSITE-COPY.md` | Ready-to-paste text for the coming-soon page, five pages and footer |
+| `04-CLIENT-MENU-FORM.xlsx` | Spreadsheet the client fills in: hours, delivery, prices, options, allergens |
 
 ---
 
@@ -22,7 +24,7 @@ Files in this folder:
 - [ ] Client fills in the prices and fruit/topping lists marked **TBC** in `02-MENU-SETUP.md`
 - [ ] Client sends ingredients and allergens for every recipe (you do not decide allergens)
 
-Tip: send the client `02-MENU-SETUP.md` as their "menu form" on day 1 — it is the longest wait.
+Tip: send the client `04-CLIENT-MENU-FORM.xlsx` with the kickoff email on day 1 — it is the longest wait.
 
 ---
 
